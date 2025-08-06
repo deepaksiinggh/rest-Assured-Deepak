@@ -1,0 +1,16 @@
+[
+  {
+    "id": "21",
+    "name": "Deepak",
+    "location": "Pune",
+    "phone": "9294545454",
+    "courses": ["java", "python"]
+  },
+  {
+    "id": "22",
+    "name": "Lavi",
+    "location": "Pune",
+    "phone": "9294545454",
+    "courses": ["java", "python"]
+  }
+]
