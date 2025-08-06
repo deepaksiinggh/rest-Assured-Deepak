@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="day_7.testBarearAuthentication">
+      <class name="day_8.DeleteUser">
         <methods>
-          <include name="digestAuthentication"/>
+          <include name="deleteUser"/>
         </methods>
-      </class> <!-- day_7.testBarearAuthentication -->
+      </class> <!-- day_8.DeleteUser -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
